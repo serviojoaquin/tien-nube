@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Desarrollo Web Store | Tiendanube</title>
+    <meta name="description" content="Catalogo conectado a productos publicos de Tiendanube." />
+    <link rel="preconnect" href="https://dcdn-us.mitiendanube.com" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="market-header">
+      <div class="header-inner header-main">
+        <a class="brand" href="/" aria-label="Inicio">
+          <span class="brand-icon">DW</span>
+          <span class="brand-text">desarrollo<br />web</span>
+        </a>
+
+        <form class="search" role="search">
+          <input type="search" placeholder="Buscar productos, marcas y mas..." aria-label="Buscar productos" />
+          <button type="submit" aria-label="Buscar"></button>
+        </form>
+
+        <a class="subscription" href="https://desarrolloweb4.mitiendanube.com/productos/" target="_blank" rel="noopener">
+          Tienda conectada
+        </a>
+      </div>
+
+      <nav class="header-inner header-nav" aria-label="Navegacion principal">
+        <a class="shipping" href="https://desarrolloweb4.mitiendanube.com/productos/" target="_blank" rel="noopener">
+          <span class="pin"></span>
+          <span>Enviar a Joaco<br /><strong>Calle Trinidad 500</strong></span>
+        </a>
+        <div class="nav-links">
+          <a href="#catalog">Categorias</a>
+          <a href="#offers">Ofertas</a>
+          <a href="#catalog">Cupones</a>
+          <a href="#catalog">Mas vendidos</a>
+          <a href="https://desarrolloweb4.mitiendanube.com/productos/" target="_blank" rel="noopener">Tienda original</a>
+        </div>
+        <div class="account-links">
+          <span class="avatar">JS</span>
+          <span>JOAQUIN</span>
+          <a href="#catalog">Mis compras</a>
+          <span class="cart-dot"></span>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero-market" aria-labelledby="page-title">
+        <button class="slider-control left" type="button" aria-label="Anterior"></button>
+        <div class="hero-content">
+          <div class="hero-copy">
+            <span class="store-pill">TIENDANUBE + WEB PROPIA</span>
+            <h1 id="page-title">Vende tus productos con una pagina que parece grande desde el primer click.</h1>
+            <p>Catalogo en vivo, compra directa y una experiencia pensada para que tus clientes confien.</p>
+          </div>
+          <div class="hero-showcase" aria-hidden="true">
+            <div class="phone-mock">
+              <span></span>
+              <strong id="hero-count">...</strong>
+              <small>productos</small>
+            </div>
+            <div class="discount-pill">Hasta 25% OFF</div>
+          </div>
+        </div>
+        <button class="slider-control right" type="button" aria-label="Siguiente"></button>
+        <div class="hero-dots" aria-hidden="true">
+          <span></span><span></span><span></span><span></span><span></span>
+        </div>
+      </section>
+
+      <section class="quick-cards" id="offers" aria-label="Accesos rapidos">
+        <article class="quick-card">
+          <h2>Visto recientemente</h2>
+          <div class="mini-visual watch"></div>
+          <p>Tu catalogo queda listo para seguir vendiendo.</p>
+          <a href="#catalog">Continuar viendo</a>
+        </article>
+        <article class="quick-card">
+          <h2>Medios de pago</h2>
+          <div class="mini-visual wallet"></div>
+          <p>Mostra precios claros y lleva al checkout real.</p>
+          <a href="#catalog">Conocer opciones</a>
+        </article>
+        <article class="quick-card">
+          <h2>Menos friccion</h2>
+          <div class="mini-visual coin"></div>
+          <p>Un boton Comprar abre el producto original.</p>
+          <a href="#catalog">Comprar rapido</a>
+        </article>
+        <article class="quick-card">
+          <h2>Mas vendidos</h2>
+          <div class="mini-visual bag"></div>
+          <p>Cards simples para comparar y decidir.</p>
+          <a href="#catalog">Explorar productos</a>
+        </article>
+        <article class="quick-card">
+          <h2>Compra protegida</h2>
+          <div class="mini-visual shield"></div>
+          <p>La compra sucede dentro de Tiendanube.</p>
+          <a href="#catalog">Como funciona</a>
+        </article>
+      </section>
+
+      <section class="promo-strip" aria-label="Promociones">
+        <article class="promo black">
+          <span>Equipa tu tienda</span>
+          <strong>Hasta 40% OFF en tu nueva web</strong>
+        </article>
+        <article class="promo green">
+          <span>Modo vendedor</span>
+          <strong>Tu catalogo conectado en minutos</strong>
+        </article>
+      </section>
+
+      <section class="catalog" id="catalog" aria-labelledby="catalog-title">
+        <div class="catalog-head">
+          <div>
+            <h2 id="catalog-title">Productos de la tienda</h2>
+            <p id="status">Cargando productos desde Tiendanube...</p>
+          </div>
+          <button class="refresh-button" id="refresh" type="button">Actualizar</button>
+        </div>
+        <div class="product-grid" id="products" aria-live="polite"></div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>Demo comercial conectada a productos publicos de Tiendanube.</span>
+      <span id="source"></span>
+    </footer>
+
+    <script src="./app.js" type="module"></script>
+  </body>
+</html>
