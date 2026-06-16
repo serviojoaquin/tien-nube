@@ -50,6 +50,12 @@ async function loadProducts() {
 
   try {
     const response = await fetch("/api/products");
+    const contentType = response.headers.get("content-type") || "";
+
+    if (!contentType.includes("application/json")) {
+      throw new Error("La API no devolvio JSON. Revisa la funcion /api/products en Vercel.");
+    }
+
     const data = await response.json();
 
     if (!response.ok) {
